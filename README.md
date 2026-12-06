@@ -2,6 +2,8 @@
 
 A modern, high-conversion Hero Section for estimating journey expenses, built with React and Tailwind CSS.
 
+[Read the project overview and presentation notes](PROJECT_OVERVIEW.md) for a fuller description of the app, architecture, technologies, and current limitations.
+
 ## Features
 
 - Full-width background image with dark overlay for text readability
